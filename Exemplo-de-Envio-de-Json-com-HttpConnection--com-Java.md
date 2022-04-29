@@ -39,3 +39,7 @@ try {
         e.printStackTrace();
  
      }
+
+
+Fonte 
+https://stackoverflow.com/questions/21404252/post-request-send-json-data-java-httpurlconnection
